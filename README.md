@@ -1,7 +1,4 @@
 # UpdateOS
-
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 Sample app for installing Windows updates during an Autopilot deployment.
 Add the UpdateOS.intunewin app to Intune and specify the following command line:
 
